@@ -201,7 +201,7 @@ not as evidence that the dependency was bundled.
 | `verify-syntax` | `false` | `mode: build` only. Compile generated files in memory. |
 | `provenance-manifest` | | `mode: build` only. Path for a local JSON provenance manifest. |
 | `extra-args` | | Raw extra CLI arguments. No validation; an escape hatch. |
-| `pyobfus-version` | *(empty)* | Exact version pin, e.g. `0.15.0`, installed as `pyobfus==<input>`. Empty runs plain `pip install pyobfus`; see Requirements for resolution and reuse behavior. Pin for reproducible CI. |
+| `pyobfus-version` | *(empty)* | Exact version pin, e.g. `0.17.0`, installed as `pyobfus==<input>`. Empty runs plain `pip install pyobfus`; see Requirements for resolution and reuse behavior. Pin for reproducible CI. |
 | `install` | `true` | Set `false` if an earlier step already installed pyobfus. |
 | `working-directory` | `.` | Directory to run in. |
 
