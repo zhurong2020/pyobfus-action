@@ -13,6 +13,7 @@ tied to a pyobfus major version; pin `pyobfus-version` if you need that.
 
 - Clarify GitHub job-summary disclosure and the dependency-lookup scope of
   `offline`; Pro CI license verification still requires network access.
+- Update the `pyobfus-version` pin example to Core 0.17.0 (published 2026-12-11).
 - Limit the artifact/output guarantee to findings gates: CLI tool errors
   publish only `exit-code` and `status: error`, without saving the JSON result
   or writing a job summary. Correct the driver comments on structured errors.
